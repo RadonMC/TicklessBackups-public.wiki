@@ -55,7 +55,7 @@ Tickless Backups is designed for dedicated servers. It has no other dependencies
 | `/backup restore <name>` | Schedule a restore, applied when the server stops |
 | `/backup restore cancel` | Cancel a scheduled restore |
 
-See [Commands](docs/commands.md) for details.
+See [Commands](Commands) for details.
 
 ## Documentation
 

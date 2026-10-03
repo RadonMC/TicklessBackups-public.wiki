@@ -39,9 +39,9 @@ Backup '2026-10-03_12-00-00_before_the_big_update' completed: 412 files, 38.4 Mi
 | `38.4 MiB` | Size of the compressed archive |
 | `in 2.1 s` | Total time of the backup, from start to verified archive |
 | `saving was paused for 85 ms` | How long world autosave was off. This is the only moment the world's files are held still |
-| `snapshot by reflink` / `snapshot by copy` | How the snapshot was taken. See [How it works](how-it-works.md#reflink-or-copy) |
+| `snapshot by reflink` / `snapshot by copy` | How the snapshot was taken. See [How it works](How-it-works#reflink-or-copy) |
 
-If a backup fails you get `Backup '<name>' failed: <reason> (see the server log for details)`. Autosave is always turned back on, whether the backup succeeded or not. See [Troubleshooting](troubleshooting.md).
+If a backup fails you get `Backup '<name>' failed: <reason> (see the server log for details)`. Autosave is always turned back on, whether the backup succeeded or not. See [Troubleshooting](Troubleshooting).
 
 ## `/backup status`
 
@@ -79,7 +79,7 @@ Re-reads `config/tickless-backups.json`. New settings apply from the **next** ba
 
 If the file had a syntax error when the server started, the mod could not start. After you fix the file, `/backup reload` starts it without restarting the server. If the file is still invalid, you get `Could not load the configuration: …` and your file is **not** overwritten.
 
-See [Configuration](configuration.md).
+See [Configuration](Configuration).
 
 ## `/backup restore <name>`
 
@@ -96,7 +96,7 @@ Schedules a restore of the named backup. **It does not change the world right aw
 
 Running `/backup restore` **without a name does nothing**: it shows how to use the command and your three most recent backups. It can never replace the world by accident.
 
-Read [Restoring a backup](restoring.md) before your first restore.
+Read [Restoring a backup](Restoring) before your first restore.
 
 ## `/backup restore cancel`
 

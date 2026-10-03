@@ -31,7 +31,7 @@ Do not use a jar built for a different Minecraft version. Do not use the `-sourc
    Backups ready: /path/to/your/server/backups
    ```
 
-5. The first start creates `config/tickless-backups.json` with the default settings. See [Configuration](configuration.md) to change them.
+5. The first start creates `config/tickless-backups.json` with the default settings. See [Configuration](Configuration) to change them.
 
 ## Who can run the commands?
 
@@ -80,4 +80,4 @@ If you remove the mod while a restore is still scheduled, the restore will not h
 
 ## Using it with a hosting provider
 
-Many hosting panels let you upload mods and edit files in `config/`. You need console access to run `/backup` commands (or be able to run them in game as a level 4 operator). If your host runs the server inside a container, see [Troubleshooting](troubleshooting.md) for the note about reflink.
+Many hosting panels let you upload mods and edit files in `config/`. You need console access to run `/backup` commands (or be able to run them in game as a level 4 operator). If your host runs the server inside a container, see [Troubleshooting](Troubleshooting) for the note about reflink.

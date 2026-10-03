@@ -59,12 +59,12 @@ See [Commands](docs/commands.md) for details.
 
 ## Documentation
 
-- [Installation](docs/installation.md)
-- [Commands](docs/commands.md)
-- [Configuration](docs/configuration.md)
-- [Restoring a backup](docs/restoring.md)
-- [How it works](docs/how-it-works.md)
-- [Troubleshooting and FAQ](docs/troubleshooting.md)
+- [Installation](Installation.md)
+- [Commands](Commands.md)
+- [Configuration](Configuration.md)
+- [Restoring a backup](Restoring.md)
+- [How it works](How-it-works.md)
+- [Troubleshooting and FAQ](Troubleshooting.md)
 
 ## Compatibility notes
 

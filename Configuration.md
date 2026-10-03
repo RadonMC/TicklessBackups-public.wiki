@@ -70,7 +70,7 @@ Where finished backups are stored.
 
 If `true`, the mod first tries a copy-on-write snapshot (reflink), which takes milliseconds and almost no extra disk space. If the filesystem does not support it, the mod automatically falls back to a normal copy. You never need to turn this off for it to work.
 
-Set it to `false` only if you want to force the normal copy. See [How it works](how-it-works.md#reflink-or-copy) for the supported filesystems.
+Set it to `false` only if you want to force the normal copy. See [How it works](How-it-works#reflink-or-copy) for the supported filesystems.
 
 ### `drainTimeoutSeconds`
 
@@ -148,6 +148,6 @@ If you delete the file, a new one with the defaults is created at the next start
 
 | File | Purpose |
 |---|---|
-| `config/tickless-pending-restore.json` | Exists only while a restore is scheduled. Created by `/backup restore`, removed once the restore has been applied or cancelled. See [Restoring a backup](restoring.md). |
+| `config/tickless-pending-restore.json` | Exists only while a restore is scheduled. Created by `/backup restore`, removed once the restore has been applied or cancelled. See [Restoring a backup](Restoring). |
 | `config/tickless-pending-restore.json.invalid` | A restore request the mod could not read. Kept so you can inspect it. Safe to delete. |
 | `.tickless-staging/` (next to the world folder) | Temporary snapshot while a backup runs. Removed automatically, even after a failure. |
